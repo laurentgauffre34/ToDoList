@@ -1,4 +1,4 @@
-const input = document.querySelector(".input");
+const input = document.getElementById("input");
 const btn = document.querySelector(".btn");
 const task = document.querySelector(".task");
 
